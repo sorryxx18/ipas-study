@@ -340,7 +340,7 @@
   const TOKEN_KEY = 'ipas_demo_gh_token';
 
   // These are the SAME root-level files the production server.ts reads/writes,
-  // so progress made here and progress made via study.tfd-train.com converge
+  // so progress made here and progress made via study.2nd-team.com converge
   // through the same GitHub repo (each side syncs when triggered, not live).
   const SYNC_FILES = {
     progress: 'progress.json',
